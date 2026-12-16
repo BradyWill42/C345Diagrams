@@ -5,28 +5,28 @@
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="9G-2MUxxdcrKrlrFT62j-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;align=left;" value="Lab 4 - Logical Diagram" vertex="1">
-          <mxGeometry height="18" width="180.65" x="1578.44" y="554.7" as="geometry" />
+          <mxGeometry height="20.58" width="180.65" x="1578.44" y="444.53" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-2" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="CNIT455 Public&lt;div&gt;44.104.0.0/16&lt;/div&gt;&lt;div&gt;Upstream gateway 44.104.0.1&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100.99" width="280.43" x="2170.27" y="550" as="geometry" />
+          <mxGeometry height="115.45" width="280.43" x="2170.27" y="439.16" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-3" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;" value="Phase I - Captive Portal" vertex="1">
-          <mxGeometry height="19.57" width="219.36" x="1710.91" y="664.29" as="geometry" />
+          <mxGeometry height="22.37" width="219.36" x="1710.91" y="569.81" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-4" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="pfSense 1&lt;div&gt;WAN 44.104.13.20/16&lt;/div&gt;&lt;div&gt;LAN 192.168.1.1&lt;/div&gt;&lt;div&gt;CAPTIVEPORTAL 192.168.2.1&lt;/div&gt;" vertex="1">
-          <mxGeometry height="115.86" width="240" x="1703.17" y="697.95" as="geometry" />
+          <mxGeometry height="132.45" width="240" x="1703.17" y="608.29" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-5" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Private LAN&lt;div&gt;192.168.1.0/24&lt;/div&gt;" vertex="1">
-          <mxGeometry height="97.85" width="188.39" x="1587.04" y="954.72" as="geometry" />
+          <mxGeometry height="111.86" width="188.39" x="1587.04" y="901.82" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-6" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Captive Portal&lt;div&gt;192.168.2.0/24&lt;/div&gt;&lt;div&gt;Private LAN blocked&lt;/div&gt;" vertex="1">
-          <mxGeometry height="97.85" width="214.19" x="1864.89" y="954.72" as="geometry" />
+          <mxGeometry height="111.86" width="214.19" x="1864.89" y="901.82" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-7" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="PFSENSE-DC&lt;div&gt;192.168.1.10&lt;/div&gt;&lt;div&gt;cnit455g13a.lcl&lt;/div&gt;&lt;div&gt;CaptivePortal_Users&lt;/div&gt;" vertex="1">
-          <mxGeometry height="121.34" width="212.47" x="1575" y="1110.5" as="geometry" />
+          <mxGeometry height="138.71" width="212.47" x="1575" y="1079.9" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-8" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Windows 11 Client&lt;div&gt;192.168.2.50&lt;/div&gt;" vertex="1">
-          <mxGeometry height="100.2" width="198.71" x="1872.63" y="1120.68" as="geometry" />
+          <mxGeometry height="114.55" width="198.71" x="1872.63" y="1091.54" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-9" edge="1" parent="1" source="9G-2MUxxdcrKrlrFT62j-2" style="edgeStyle=none;curved=1;rounded=0;html=1;fontSize=12;startArrow=none;endArrow=none;exitX=0.31;exitY=0.8;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.625;entryY=0.2;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" target="9G-2MUxxdcrKrlrFT62j-4" value="">
           <mxGeometry relative="1" as="geometry" />
@@ -48,31 +48,31 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-14" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=13;fontStyle=1;strokeColor=none;fillColor=none;" value="Phase II - PacketFence" vertex="1">
-          <mxGeometry height="19.57" width="218.49" x="2503.18" y="664.29" as="geometry" />
+          <mxGeometry height="22.37" width="218.49" x="2503.18" y="569.81" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-15" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="pfSense 2&lt;div&gt;WAN 44.104.13.21/16&lt;/div&gt;&lt;div&gt;MGMT 172.30.1.1&lt;/div&gt;&lt;div&gt;PROD 172.30.3.1&lt;/div&gt;" vertex="1">
-          <mxGeometry height="115.86" width="240" x="2492.85" y="697.95" as="geometry" />
+          <mxGeometry height="132.45" width="240" x="2492.85" y="608.29" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-16" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="PacketFence ZEN&lt;div&gt;Out-of-band NAC&lt;/div&gt;&lt;div&gt;MGMT 172.30.1.10&lt;/div&gt;&lt;div&gt;REG 172.30.2.10&lt;/div&gt;&lt;div&gt;PROD 172.30.3.10&lt;/div&gt;" vertex="1">
-          <mxGeometry height="122.9" width="253.76" x="2485.11" y="833.38" as="geometry" />
+          <mxGeometry height="140.5" width="253.76" x="2485.11" y="763.11" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-17" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Management (VLAN 513)&lt;div&gt;172.30.1.0/24&lt;/div&gt;&lt;div&gt;EVE-NG 172.30.1.30&lt;/div&gt;&lt;div&gt;Admin PC 172.30.1.50&lt;/div&gt;" vertex="1">
-          <mxGeometry height="112.72" width="270.11" x="2135" y="964.9" as="geometry" />
+          <mxGeometry height="128.86" width="270.11" x="2135" y="913.46" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-18" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Registration (VLAN 613)&lt;div&gt;172.30.2.0/24&lt;/div&gt;&lt;div&gt;PacketFence DHCP&lt;/div&gt;&lt;div&gt;172.30.2.100 - 172.30.2.200&lt;/div&gt;" vertex="1">
-          <mxGeometry height="112.72" width="248.6" x="2487.69" y="964.9" as="geometry" />
+          <mxGeometry height="128.86" width="248.6" x="2487.69" y="913.46" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-19" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Production (VLAN 713)&lt;div&gt;172.30.3.0/24&lt;/div&gt;&lt;div&gt;pfSense DHCP&lt;/div&gt;&lt;div&gt;172.30.3.100 - 172.30.3.200&lt;/div&gt;" vertex="1">
-          <mxGeometry height="112.72" width="245.16" x="2799.95" y="964.9" as="geometry" />
+          <mxGeometry height="112.72" width="245.16" x="2749" y="891" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-20" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="NAC-SW1 (Arista vEOS)&lt;div&gt;Management1 172.30.1.20&lt;/div&gt;&lt;div&gt;802.1X / MAC authentication&lt;/div&gt;" vertex="1">
-          <mxGeometry height="93.16" width="241.72" x="2491.13" y="1120.67" as="geometry" />
+          <mxGeometry height="106.5" width="241.72" x="2491.13" y="1091.53" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-21" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Client1 (Windows 10)&lt;div&gt;VLAN 2 → VLAN 3 after approval&lt;/div&gt;&lt;div&gt;172.30.2.195 → 172.30.3.100&lt;/div&gt;" vertex="1">
-          <mxGeometry height="82.98" width="248.6" x="2313.93" y="1241.23" as="geometry" />
+          <mxGeometry height="94.86" width="248.6" x="2313.93" y="1229.35" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-22" parent="1" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fontSize=12;" value="Client2 (Windows 10)&lt;div&gt;RADIUS Access-Reject&lt;/div&gt;&lt;div&gt;No DHCP lease&lt;/div&gt;" vertex="1">
-          <mxGeometry height="82.98" width="216.77" x="2676.94" y="1241.23" as="geometry" />
+          <mxGeometry height="94.86" width="216.77" x="2676.94" y="1229.35" as="geometry" />
         </mxCell>
         <mxCell id="9G-2MUxxdcrKrlrFT62j-23" edge="1" parent="1" source="9G-2MUxxdcrKrlrFT62j-2" style="edgeStyle=none;curved=1;rounded=0;html=1;fontSize=12;startArrow=none;endArrow=none;exitX=0.8;exitY=0.8;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=1.5;labelBackgroundColor=#FFFFFF;" target="9G-2MUxxdcrKrlrFT62j-15" value="">
           <mxGeometry relative="1" as="geometry" />
